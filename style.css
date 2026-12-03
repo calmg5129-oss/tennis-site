@@ -5,7 +5,7 @@
 }
 
 .hero-block {
-    background-image: url('/image/section__hero_image.png');
+    background-image: url('image/section__hero_image.png')
     background-size: cover;
     background-position: center top;
     background-repeat: no-repeat;
