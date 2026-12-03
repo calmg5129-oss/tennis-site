@@ -1,0 +1,352 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.hero-block {
+    background-image: url('/image/section__hero_image.png');
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 35px;  
+}
+
+.header__nav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.header__nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+.social__list{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.section__hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-grow: 1;
+    padding-left: 10%;
+    color: white;
+}
+
+.hero__title {
+    font-size: 48px;
+    line-height: 1.2;
+}
+
+.hero__video {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.hero__play-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    background-color: #8D86C9;
+    border-radius: 50%;
+    font-size: 16px;
+    padding-left: 4px;
+}
+
+.hero__viedo-text {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* Контейнер для карточек */
+.hero__card {
+    display: flex;
+    gap: 12px;
+    margin-top: 80px;
+    margin-bottom: -50px; /* Чтобы карточки немного наезжали на след. секцию */
+    position: relative;
+    z-index: 10;
+}
+
+.hero__cards {
+    display: flex;
+    flex-direction: column;
+    padding: 35px;
+    gap: 17px;
+    background-color: #8D86C9;
+    width: 315px;
+    height: 152px;
+}
+
+.hero__cards p {
+    font-size: 18px;
+    color: white;
+}
+
+.card__link {
+    text-decoration: none;
+}
+
+.card__link-text {
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+}
+
+/* --- СЕКЦИИ ИЗ MAIN --- */
+main {
+    padding: 0 10%;
+}
+
+/* Секция с карточками (Корты) */
+.section__cards {
+    display: flex;
+    gap: 30px;
+    margin-top: 120px; /* Отступ от hero-блока */
+    margin-bottom: 100px;
+}
+
+.cards__item {
+    position: relative;
+    flex: 1;
+    height: 400px;
+}
+
+.cards__item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cards__text {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+/* Секция О клубе */
+.section__about {
+    display: flex;
+    gap: 50px;
+    background-color: #f5efe6;
+    padding: 50px;
+    margin-bottom: 100px;
+    align-items: center;
+}
+
+.about__img {
+    flex: 1;
+}
+
+.about__img img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.about__text {
+    flex: 1;
+}
+
+.about__text h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about__text p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+    font-size: 14px;
+    color: #555;
+}
+
+.about__text h3 {
+    margin: 20px 0 15px;
+    font-size: 18px;
+}
+
+.about__list {
+    list-style: none;
+}
+
+.about__list li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #555;
+}
+
+.about__list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #8D86C9;
+    font-weight: bold;
+}
+
+/* Секция Тренеры */
+.section__staff {
+    margin-bottom: 100px;
+}
+
+.staff__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.staff__header h2 {
+    font-size: 32px;
+}
+
+.staff__arrows {
+    display: flex;
+    gap: 10px;
+}
+
+.staff__arrow {
+    background-color: #8D86C9;
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.staff__grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+}
+
+.staff__card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.staff__card h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.staff__card p {
+    font-size: 12px;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* Секция Цены и Услуги */
+.section__price {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 100px;
+}
+
+.price__block {
+    flex: 1;
+}
+
+.price__block h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.price__list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.price__list li {
+    background-color: #8D86C9;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+}
+
+.services__block {
+    flex: 1;
+}
+
+.services__card {
+    position: relative;
+    height: 300px;
+}
+
+.services__card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.services__card p {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* --- FOOTER --- */
+.footer {
+    background-color: #f5efe6;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: #666;
+}
+
+.footer__nav {
+    display: flex;
+    gap: 20px;
+}
+
+.footer__nav a {
+    text-decoration: none;
+    color: #666;
+}
+
+.footer_social {
+    display: flex;
+    gap: 15px;
+}
+
+.footer_social img {
+    width: 20px;
+    height: 20px;
+}
